@@ -17,4 +17,9 @@ public class Main {
         double sum = num1 + num2;
         System.out.println(num1 + " + " + num2 + " = " + sum);
     }
+    static void subtraction ( double num1, double num2){
+        double sub = num1 - num2;
+        System.out.println(num1 + " - " + num2 + " = " + sub);
+    }
+
 }
