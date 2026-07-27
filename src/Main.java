@@ -13,4 +13,8 @@ public class Main {
         System.out.println("5. Exit\n");
         System.out.print("Enter choice: ");
     }
+    static void addition ( double num1, double num2){
+        double sum = num1 + num2;
+        System.out.println(num1 + " + " + num2 + " = " + sum);
+    }
 }
