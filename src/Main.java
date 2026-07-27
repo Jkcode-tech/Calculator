@@ -3,6 +3,38 @@ import java.util.Scanner;
 public class Main {
     public static void main(String[] args) {
         System.out.println("\n    -* Welcome to Calculator *-");
+        Scanner sc = new Scanner(System.in);
+
+        while (true) {
+            menu();
+            int choice = sc.nextInt();
+            if (choice == 5) {
+                System.out.print("Thank you!");
+                return;
+            } else if (choice < 1 || choice > 5) {
+                System.out.println("Invalid choice! Please select a valid choice.");
+            }
+            System.out.print("Enter num1 : ");
+            double num1 = sc.nextDouble();
+            System.out.print("Enter num2 : ");
+            double num2 = sc.nextDouble();
+
+            switch (choice) {
+                case 1:
+                    addition(num1, num2);
+                    break;
+                case 2:
+                    subtraction(num1, num2);
+                    break;
+                case 3:
+                    multiplication(num1, num2);
+                    break;
+                case 4:
+                    division(num1, num2);
+                    break;
+            }
+
+        }
     }
 
     static void menu() {
