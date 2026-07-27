@@ -21,5 +21,9 @@ public class Main {
         double sub = num1 - num2;
         System.out.println(num1 + " - " + num2 + " = " + sub);
     }
+    static void multiplication ( double num1, double num2){
+        double multi = num1 * num2;
+        System.out.println(num1 + " * " + num2 + " = " + multi);
+    }
 
 }
